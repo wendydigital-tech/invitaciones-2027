@@ -92,7 +92,7 @@ fieldset{border:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:calc(
 {const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],L=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),S=x=>{x=L(x);return x*x*(3-2*x)},Q=matchMedia('(prefers-reduced-motion:reduce)').matches;
 history.scrollRestoration='manual';
 const an=(e,k,d,w=0,z='cubic-bezier(.6,0,.2,1)')=>(typeof e=='string'?$(e):e).animate(k,{duration:Q?1:d,delay:Q?0:w,easing:z,fill:'both'});
-$$('[data-l]').forEach(e=>{const t=e.textContent;e.setAttribute('aria-label',t);e.classList.remove('oro');e.innerHTML=[...t].map((c,i)=>`<span aria-hidden="true" class="oro" style="--i:${i};padding-inline:.09em;margin-inline:-.09em">${c}</span>`).join('')});
+$$('[data-l]').forEach(e=>{const t=e.textContent;e.setAttribute('aria-label',t);e.classList.remove('oro');e.innerHTML=[...t].map((c,i)=>`<span aria-hidden="true" class="oro" style="--i:${i};padding:.3em .34em .5em;margin:-.22em -.34em -.34em">${c}</span>`).join('')});
 // polvo dorado, estrellitas y burbujas de luz: pocas y lentas
 const cv=$('#aire'),cx=cv.getContext('2d');let W,H,D;const mide=()=>{const r=cv.getBoundingClientRect();D=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=W*D;cv.height=H*D};mide();addEventListener('resize',mide);
 const CO=['#f7c3c6','#d8cdf3','#c3dff2','#ffe2a3'],est=new Path2D(Array.from({length:10},(_,i)=>{const r=i%2?.5:1,a=i*Math.PI/5;return(i?'L':'M')+(r*Math.sin(a)).toFixed(3)+' '+(-r*Math.cos(a)).toFixed(3)}).join('')+'Z'),cora=new Path2D('M0 .9C-1.300 0-1-.9-.45-.9-.15-.9 0-.6 0-.5 0-.6 .15-.9 .45-.9 1-.9 1.300 0 0 .9Z');
