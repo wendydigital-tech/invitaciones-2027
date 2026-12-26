@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Pasaporte XV de Sofía</title>
+<meta name="claude:search" content="Invitación web de quince años con forma de pasaporte rosa: se toca, un avión dorado despega y sale el pase de abordar con foto, fecha y lugar. Luego hay fotos, cuenta regresiva, datos del vuelo, vestimenta, regalos y confirmación de asistencia.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="description" content="Toca el pasaporte y despega: una invitación web de quince años de muestra."><meta property="og:type" content="website"><meta property="og:title" content="Pasaporte XV de Sofía"><meta property="og:description" content="Toca el pasaporte y despega."><meta property="og:url" content="https://wendydigital-tech.github.io/invitaciones-2027/pasaporte/"><meta property="og:image" content="https://wendydigital-tech.github.io/invitaciones-2027/vista/pasaporte.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;1,6..96,500&family=Cormorant+Garamond:wght@500;600&family=Ms+Madi&family=Outfit:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+/* 1rem = 10px en un celular de 390px: todo el diseño escala con la pantalla */
+:root{font-size:min(2.5641vw,11px);color-scheme:light;--rosa:#cf7d84;--rosa2:#c25a78;--tinta:#7b5660;--oro:#a27a3c;--crema:#fcf3e4;--alto:max(100svh,54rem)}
+*{box-sizing:border-box;margin:0}
+html{overflow-x:clip;background:#fbe9e2;scrollbar-width:thin}
+body{width:39rem;margin:auto;overflow-x:clip;position:relative;color:var(--tinta);font:500 1.5rem/1.5 'Bodoni Moda',Didot,serif;background:url(arte/cielo.webp) top/100% auto}
+@media(min-width:440px){body{box-shadow:0 0 6rem #c97f7f40}}
+img{display:block}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:.2rem solid var(--rosa2);outline-offset:.3rem}
+.et{font:500 1.05rem/1.4 Outfit,sans-serif;letter-spacing:.17em;text-transform:uppercase}
+.gui{font-family:'Pinyon Script',cursive;font-weight:400;color:var(--oro);line-height:1.1}
+h2.gui{font-size:5rem;text-align:center;background:linear-gradient(100deg,#8d6530,#c39a55 45%,#8d6530 90%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:.4rem 1rem .8rem}
+
+/* portada */
+#portada{position:relative;height:var(--alto);overflow:hidden;background:url(arte/papel.webp) center/cover}
+#portada::after{content:"";position:absolute;inset:auto 0 0;height:9rem;background:linear-gradient(#fdeee800,#fdeee8);z-index:0}
+#mesa{position:absolute;left:0;top:max(0rem,(var(--alto) - 69rem)/2);transform-origin:50% 0;width:39rem;height:69rem;z-index:1}
+#salu{position:absolute;inset:1rem 0 auto;text-align:center;background:radial-gradient(closest-side,#fff9 30%,#fff0);padding:.2rem 0 1.4rem}
+#salu .gui{font-size:3.9rem;color:#8b4c68}
+.pase{position:absolute;left:5rem;top:8rem;width:29rem;height:52.4rem;border-radius:2.4rem 2.4rem 1.6rem 1.6rem;filter:drop-shadow(0 .5rem .9rem #a55f5a55);text-align:center}
+.papel{position:absolute;inset:0;border-radius:inherit;background:linear-gradient(180deg,var(--rosa) 2.7rem,var(--crema) 2.7rem);
+ -webkit-mask:radial-gradient(circle .75rem at 0 40rem,#0000 97%,#000) left/51% 100% no-repeat,radial-gradient(circle .75rem at 100% 40rem,#0000 97%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle .75rem at 0 40rem,#0000 97%,#000) left/51% 100% no-repeat,radial-gradient(circle .75rem at 100% 40rem,#0000 97%,#000) right/51% 100% no-repeat}
+.papel::after{content:"";position:absolute;left:1rem;right:1rem;top:39.95rem;border-top:.15rem dotted #a8807a}
+.pase>*:not(.papel){position:absolute;left:0;right:0}
+.pase .banda{top:.7rem;color:#ffeae2;font-size:.82rem}
+.marco{top:3.2rem;width:11.6rem;height:14.4rem;margin:auto;background:#fffdf8;padding:.5rem;border-radius:.6rem;box-shadow:0 0 0 .1rem #b88f6a,0 .3rem .8rem #7a4a3a33}
+.marco img{width:100%;height:100%;object-fit:cover;border-radius:.3rem;outline:.1rem solid #b88f6a88}
+#nom{top:19.8rem;font-size:6.1rem;line-height:1.15;color:var(--oro)}
+#gui1{bottom:.8rem;width:27.6rem;margin:auto}
+#p-ape{font:500 1.22rem/1 'Bodoni Moda',serif;letter-spacing:.14em}
+#p-fec{font-size:2.35rem;letter-spacing:.09em;line-height:1}
+#avioncito{position:absolute;width:2.5rem;top:40.3rem;left:18.1rem!important;right:auto!important;transform:rotate(66deg)}
+#pasap{position:absolute;left:3.2rem;top:13.2rem;width:32.8rem;height:47.4rem;border-radius:.5rem 1.7rem 1.7rem .5rem;background:url(arte/cuero.webp) center/cover;box-shadow:inset .9rem 0 1.1rem -.7rem #7c35404d,inset 0 .1rem 0 #ffffff40,inset -.12rem -.12rem .2rem #7c354055,.1rem .8rem 1.6rem #8d484866;border:0;padding:0;display:block;text-align:center;-webkit-tap-highlight-color:transparent}
+.foil{background:linear-gradient(105deg,#a8752f 0%,#d9ab5c 22%,#b98238 38%,#e7bf74 52%,#a8752f 68%,#dcae60 84%,#a8752f);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 .06rem 0 #ffe6b066) drop-shadow(0 -.05rem 0 #6d2b2b66)}
+#pasap .foil{position:absolute;left:0;right:0}
+#t1{top:3.1rem;font:600 3.95rem/1.2 'Cormorant Garamond',serif;letter-spacing:.115em;text-indent:.115em}
+#t2{top:8.7rem;font:600 1.95rem/1.2 'Cormorant Garamond',serif;letter-spacing:.13em}
+#t3{top:31.8rem;font:400 9.4rem/1.25 'Ms Madi',cursive;padding:0 2rem}
+#rosa{position:absolute;left:5.6rem;top:11.2rem;width:21.6rem;height:21.6rem;overflow:visible}
+#brillo{position:absolute;inset:0;border-radius:inherit;overflow:hidden;pointer-events:none;mix-blend-mode:soft-light;opacity:.5}
+#brillo i{position:absolute;inset:-20% auto -20% 0;width:46%;background:linear-gradient(90deg,#fff0,#fff,#fff0)}
+#cuerda{position:absolute;left:0;top:31rem;width:39rem;height:12rem;overflow:visible;pointer-events:none}
+#avion{position:absolute;left:0;top:0;width:14.6rem;height:14.6rem;margin:-7.3rem;pointer-events:none;will-change:transform}
+#avion img{width:100%}
+#polvo{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#toca{position:absolute;left:50%;top:63.3rem;translate:-50%;display:flex;align-items:center;gap:.9rem;height:3.9rem;padding:0 1.9rem 0 1rem;border:0;border-radius:9rem;background:#fffdfaf2;box-shadow:0 .3rem 1.2rem #b56a6a4d;white-space:nowrap;letter-spacing:.17em}
+#toca img{width:2.3rem;transform:rotate(38deg)}
+
+/* recorrido */
+section{position:relative}
+.cen{text-align:center}
+#carta{width:33.8rem;margin:5rem auto 0;background:var(--crema);padding:1.15rem;box-shadow:0 .5rem 1.6rem #b0706044;text-align:center}
+#carta>div{position:relative;border:.12rem solid #a99472;height:49rem;padding-top:1.2rem;outline:.06rem solid #a9947255;outline-offset:-.5rem;overflow:hidden}
+#carta .gui{font-size:3.5rem;margin:1.3rem 0 .2rem}
+#carta p{font-size:1.52rem;line-height:1.48;font-weight:600}#carta em{font-weight:600}
+#carta .et{font-size:1.06rem;margin-top:.9rem}
+#carta hr{width:7rem;border:0;border-top:.1rem solid #b99a6a;margin:.7rem auto 0}
+#carta .flo{position:absolute;left:0;bottom:-.4rem;width:100%}
+#diario{padding-top:15rem}
+#fotos{position:relative;width:27.2rem;height:38rem;margin:1.6rem auto 0;touch-action:pan-y;cursor:pointer;background:none;border:0;display:block}
+#fotos figure{position:absolute;inset:0;background:#fffefb;padding:1.1rem 1.1rem 3.4rem;box-shadow:0 .6rem 1.8rem #a7506055}
+#fotos img{width:100%;height:100%;object-fit:cover}
+.nota{color:#a56f77;font-size:1rem;margin-top:2.8rem}
+.ruta{position:relative;width:35rem;margin:3rem auto 0;display:block;overflow:visible}
+.ruta svg{display:block;width:100%;overflow:visible}
+.nube{position:absolute;width:19rem;pointer-events:none}
+.viaj{position:absolute;width:3.6rem;margin:-1.8rem;left:0;top:0;pointer-events:none;filter:saturate(.85)}
+#ventana{width:21.6rem;height:29.4rem;margin:2.4rem auto 0;border-radius:9.6rem;background:linear-gradient(150deg,#fbf4f1,#dccfcf 52%,#f4ebe9);box-shadow:0 1rem 2.4rem #b77a7a55,inset 0 0 0 .1rem #fff,inset .5rem .6rem 1.2rem #fff,inset -.6rem -.9rem 1.6rem #a58f9455;padding:3.2rem}
+#ventana>div{position:relative;width:100%;height:100%;border-radius:6.4rem;overflow:hidden;background:linear-gradient(#f3bccb,#fbdcd2 60%,#fff0df);box-shadow:0 0 0 .8rem #ece1df,0 0 0 .9rem #c6b4b6,inset 0 .8rem 1.4rem #8d5c6c55}
+#ventana .nube{width:17rem}
+#persiana{position:absolute;inset:-1rem -1rem auto;height:calc(100% + 1.4rem);background:linear-gradient(#f3eae7,#e4d7d5);box-shadow:0 .3rem .8rem #8d5c6c66;border-bottom:.5rem solid #cfbfbe}
+#cuenta{width:32rem;height:7.4rem;margin:1.2rem auto 0;display:grid;grid-template-columns:repeat(4,1fr);align-items:center;text-align:center;border-radius:.6rem;background:linear-gradient(#cb708b,#b95574);box-shadow:0 .6rem 1.4rem #b9557455;color:#ffe9de}
+#cuenta div+div{border-left:.1rem solid #ffffff40}
+#cuenta b{display:block;font:500 3.3rem/1.05 'Bodoni Moda',serif;color:#f6d18d;font-variant-numeric:tabular-nums}
+#cuenta .et{font-size:.92rem}
+.vuelo{position:relative;width:34.4rem;margin:3.2rem auto 0;border-radius:1.8rem;filter:drop-shadow(0 .5rem 1.2rem #b0706044)}
+.vuelo>div:first-child{border-radius:inherit;background:linear-gradient(var(--rosa) 5.8rem,var(--crema) 5.8rem);padding:0 2.8rem 13rem;-webkit-mask:radial-gradient(circle .95rem at 0 calc(100% - 12rem),#0000 97%,#000) left/51% 100% no-repeat,radial-gradient(circle .95rem at 100% calc(100% - 12rem),#0000 97%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle .95rem at 0 calc(100% - 12rem),#0000 97%,#000) left/51% 100% no-repeat,radial-gradient(circle .95rem at 100% calc(100% - 12rem),#0000 97%,#000) right/51% 100% no-repeat}
+.vuelo h3{height:5.8rem;display:grid;place-items:center;color:#fff0ea;font-size:1.35rem;letter-spacing:.24em}
+.dato{padding:2.1rem 0 1.5rem;border-bottom:.1rem dotted #c9a89a}.dato.fin{border:0}
+.dato .et{color:#a76f79;font-size:1rem}
+.dato p{font-size:1.85rem;line-height:1.35;color:#80525f}
+.dato .gui{font-size:3.2rem;line-height:1}
+.tres{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between}.tres p{font-size:1.6rem}
+.dato small{display:block;font:400 1.32rem/1.55 Outfit,sans-serif;color:#946a72}
+.talon{position:absolute;inset:auto 0 0;height:12rem;border-top:.14rem dashed #c79d90;margin:0 1.2rem}
+.talon svg{position:absolute;left:1rem;top:3rem;width:19rem;overflow:visible}.talon .ramo{position:absolute;right:-.4rem;bottom:0;width:10.6rem}
+.talon .av{position:absolute;left:0;top:2rem;width:3.7rem;transform:rotate(112deg)}
+.bot{display:flex;align-items:center;justify-content:center;gap:1.2rem;width:32rem;min-height:4.4rem;margin:1.4rem auto 0;border:0;border-radius:.5rem;background:linear-gradient(#cf6f8c,#b8506f);color:#fff;box-shadow:0 .5rem 1.2rem #b8506f4d,inset 0 .1rem 0 #ffffff55;text-decoration:none;font-size:1.12rem}
+.bot svg{width:1.7rem;height:1.7rem;fill:none;stroke:currentColor;stroke-width:1.7;padding:0}.bot svg+span{border-left:.1rem solid currentColor;padding-left:1.2rem}
+.bot.cla{background:#fffaf4;color:#9a5d6c;box-shadow:0 0 0 .1rem #b9868f,inset 0 0 0 .3rem #fffaf4,inset 0 0 0 .37rem #d9b3b2}
+#tag{position:relative;width:21.6rem;margin:-1rem auto 0;transform-origin:50% 0;display:block}
+#tag>svg{display:block;width:8rem;height:13.6rem;margin:0 auto -3.6rem;position:relative;z-index:2;overflow:visible}
+#tag>div{height:34.6rem;border-radius:2.6rem;background:url(arte/cuero.webp) center/cover;box-shadow:0 1rem 2.2rem #b46a6a66,inset 0 .15rem 0 #ffffff55,inset 0 -.15rem .3rem #7c354066;position:relative}
+#tag>div::before{content:"";position:absolute;inset:1rem;border:.13rem solid #d9ab5c;border-radius:1.8rem}
+#tag p{position:absolute;inset:5.4rem 2.1rem 2.5rem;border-radius:1rem;background:var(--crema);display:grid;place-content:center;gap:.6rem;font-size:2.15rem;box-shadow:inset 0 .2rem .6rem #8d5c5c40;text-align:center}
+#tag .et{font-size:.98rem;color:#a76f79;letter-spacing:.12em}
+#sobre{position:relative;width:29.4rem;height:41rem;margin:0 auto}
+#esq{position:absolute;left:1.2rem;right:1.2rem;top:0;height:26rem;background:#fffaf1;box-shadow:0 .3rem 1.2rem #a8606044;border:.1rem solid #ecd6c2;padding:1.7rem 1.5rem;text-align:center;outline:.1rem solid #ecd6c2;outline-offset:-.6rem}
+#esq i{font-size:1.8rem;display:block;margin-bottom:.5rem}#esq p{font:400 1.33rem/1.52 Outfit,sans-serif;color:#86616a}
+#sob{position:absolute;inset:auto 0 0;height:19rem;background:linear-gradient(#f2c3c4,#eeb3b9);box-shadow:0 .8rem 2rem #b46a6a55;overflow:hidden}
+#sob svg{position:absolute;inset:0;width:100%;height:100%}#sob .flo{position:absolute;bottom:-.3rem;left:0;width:100%}
+#sello{position:absolute;left:50%;top:30.2rem;width:5.8rem;margin-left:-2.9rem;filter:drop-shadow(0 .3rem .4rem #7a3f3f66)}
+#rsvp{width:33.6rem;margin:2.2rem auto 0;filter:drop-shadow(0 .5rem 1.2rem #b0706044)}
+#rsvp>div{background:#fffaf1;padding:2.4rem 1.9rem;box-shadow:inset 0 0 0 .1rem #ecd6c2;border-radius:1rem 1rem 0 0}
+#rsvp>div+div{border-radius:0 0 1rem 1rem;border-top:.14rem dashed #d29c98;padding-top:1.6rem;text-align:center}
+#rsvp label,#rsvp legend{color:#a05d6e;font-size:1.06rem;letter-spacing:.12em;padding:0}
+#rsvp input[type=text],#rsvp textarea{width:100%;border:0;border-bottom:.12rem solid #b98d8a;background:none;padding:.9rem .2rem;font:italic 500 max(1.6rem,16px)/1.4 'Bodoni Moda',serif;border-radius:0;resize:none;margin-bottom:2.6rem;display:block}
+#rsvp ::placeholder{color:#a57f86;opacity:1}
+fieldset{border:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:2.6rem}legend{margin-bottom:.9rem}
+fieldset label{position:relative;letter-spacing:0!important}
+fieldset input{position:absolute;opacity:0;inset:0}
+fieldset span{display:grid;place-items:center;height:5rem;border-radius:.6rem;font:600 1.5rem 'Bodoni Moda',serif;box-shadow:inset 0 0 0 .1rem #d8b3ac;background:#fffdf8;cursor:pointer}
+fieldset input:checked+span{background:linear-gradient(#cf6f8c,#b8506f);color:#fff}fieldset input:focus-visible+span{outline:.2rem solid var(--rosa2)}
+#rsvp .bot{width:100%;margin:0 0 1.2rem;cursor:pointer}#rsvp em{font-size:1.32rem;line-height:1.5;display:block}
+#final{padding:1rem 0 0;text-align:center;overflow:hidden}
+#final .gui{font-size:4.2rem;color:var(--oro)}#final .gui+.gui{font-size:6.6rem}
+#final p{font-size:1.9rem;letter-spacing:.14em;margin:.8rem 0 5rem}
+#final .flo{width:104%;margin:0 -2%;opacity:.86}
+#firma{font:400 1.2rem/1 Outfit,sans-serif;background:#f7dcd6;padding:1.6rem;color:#86525f;position:relative}#firma a{color:inherit}
+#musica{position:fixed;z-index:9;top:1.3rem;right:calc(50% - 18.3rem);display:flex;align-items:center;height:4.4rem;border:0;border-radius:9rem;background:#fffaf5;box-shadow:0 .3rem 1.2rem #9c4f6055;padding:.4rem;overflow:hidden}
+#musica[hidden]{display:none}#musica i{width:3.6rem;height:3.6rem;border-radius:50%;background:linear-gradient(#cf6f8c,#b04a69);display:flex;align-items:center;justify-content:center;gap:.22rem;flex:none}
+#musica b{width:.2rem;height:1.4rem;background:#fff;border-radius:1rem;transform-origin:center}
+#musica span{overflow:hidden;white-space:nowrap;font-size:1.05rem}
+.rv{will-change:opacity,transform}
+</style></head><body>
+<header id="portada"><div id="mesa">
+ <div id="salu"><div class="et">Una invitación</div><div class="gui">para ti</div></div>
+ <article class="pase" aria-label="Pase de abordar"><div class="papel"></div>
+  <div class="et banda s">Pase de abordar &nbsp; Vuelo XV</div>
+  <div class="marco s"><img src="arte/foto1.webp" alt="Foto de muestra: joven de pie en un campo de amapolas"></div>
+  <div class="et s" style="top:18.6rem;font-size:1.12rem">Mis XV años</div>
+  <h1 class="gui" id="nom">Sofía</h1>
+  <div class="s" id="p-ape" style="top:27.9rem">RIVAS MORALES</div>
+  <div class="s" id="p-fec" style="top:31.4rem">13 · 03 · 2027</div>
+  <div class="et s" style="top:34.6rem;font-size:1.06rem">Sábado · 6:45 p. m.</div>
+  <div class="s" style="top:36.7rem;font-size:1.42rem"><i>Jardín Las Nubes</i></div>
+  <svg viewBox="0 0 90 40" style="top:41rem;left:10rem;width:9rem"><path d="M2 36Q30 14 84 8" fill="none" stroke="#a8875a" stroke-width="1.3" stroke-dasharray="2 4"/></svg><img id="avioncito" src="arte/avion.webp" alt="">
+  <img id="gui1" src="arte/guirnalda.webp" alt="">
+ </article>
+ <button id="pasap" aria-label="Abrir el pasaporte de Sofía">
+  <span class="foil" id="t1">PASAPORTE</span><span class="foil" id="t2">MIS XV AÑOS</span>
+  <svg id="rosa" viewBox="-108 -108 216 216" aria-hidden="true"></svg>
+  <span class="foil" id="t3">Sofía</span><span id="brillo"><i></i></span>
+ </button>
+ <svg id="cuerda" viewBox="0 0 390 120" aria-hidden="true"><g fill="none" stroke-linecap="round"><path stroke="#7a4a1c55" stroke-width="4" transform="translate(0 2.5)"/><path stroke="#b27b31" stroke-width="3.4"/><path stroke="#f3d08a" stroke-width="1.5" stroke-dasharray="3 1.4"/></g></svg>
+ <canvas id="polvo" width="780" height="1380"></canvas>
+ <div id="avion"><img src="arte/avion.webp" alt=""></div>
+ <button id="toca" class="et"><img src="arte/avion.webp" alt="">Toca para abrir</button>
+</div></header>
+
+<main id="viaje">
+<section id="carta" class="rv"><div>
+ <svg viewBox="0 0 120 30" style="width:12rem"><path d="M4 24C24 6 40 30 58 20S84 12 92 12" fill="none" stroke="#a8875a" stroke-width="1.4" stroke-dasharray="2 4"/><image href="arte/avion.webp" x="88" y="-4" width="28" height="28" transform="rotate(68 102 10)"/></svg>
+ <div class="gui">Con mucha ilusión,</div><p>tenemos el agrado de invitarte a celebrar<br>con nosotros.</p>
+ <p style="margin-top:.6rem"><em>«Hoy despego hacia una nueva etapa,<br>con el cielo abierto frente a mí y el<br>corazón lleno de sueños».</em></p><div class="gui" style="font-size:3.1rem;margin:.1rem 0 0">Sofía</div><hr>
+ <div class="et">Con la bendición de mi mamá</div><p><em>Laura Morales Reyes</em></p><div class="et" style="margin-top:.5rem">Y de mis padrinos</div><p><em>Mónica Salas Reyes<br>Andrés Medina Solís</em></p>
+ <img class="flo" src="arte/pradera.webp" alt=""></div></section>
+
+<section id="diario" class="cen"><img class="nube" data-v="1" src="arte/nube-rosa.webp" alt="" style="right:-3rem;top:1rem"><img class="viaj" data-libre src="arte/avion.webp" alt="" style="top:10rem">
+ <h2 class="gui rv">Diario de viaje</h2><button id="fotos" class="rv" aria-label="Ver la siguiente foto"></button><div class="et nota rv">Desliza o toca las fotos &nbsp; <b style="display:inline-block;width:.55rem;height:1rem;border:solid #a56f77;border-width:0 .16rem;vertical-align:-.1rem"></b></div></section>
+
+<section><div class="ruta" data-r="onda" style="margin-top:5rem"></div><img class="nube" data-v="-1" src="arte/nube-lila.webp" alt="" style="right:-4rem;top:-5rem">
+ <div id="ventana" class="rv"><div><img class="nube" src="arte/nube-lila.webp" alt=""><img class="nube" src="arte/nube-rosa.webp" alt=""><div id="persiana"></div></div></div>
+ <h2 class="gui rv" style="margin-top:2.6rem">Despegamos en</h2><div id="cuenta" class="rv" role="timer"></div></section>
+
+<section style="padding-top:3rem"><img class="nube" data-v="1" src="arte/nube-lila.webp" alt="" style="left:-6rem;top:0"><div class="ruta" data-r="corazon"></div>
+ <article class="vuelo rv"><div><h3 class="et">Datos del vuelo</h3>
+  <div class="dato"><div class="et">Vuelo</div><p>XV · <span class="gui">Sofía</span></p></div>
+  <div class="dato"><div class="et">Fecha</div><p>Sábado 13 de marzo de 2027</p></div>
+  <div class="dato tres"><div><div class="et">Abordaje</div><p>6:45 p. m.</p></div><div><div class="et">Misa</div><p>7:00 p. m.</p></div><div><div class="et">Aterrizaje</div><p>2:00 a. m.</p></div></div>
+  <div class="dato fin"><div class="et">Destino</div><p style="font-size:2.5rem">Jardín Las Nubes</p><small>Av. de los Cedros 210<br>Urb. Jardines · Lima</small></div></div>
+  <div class="talon"><svg viewBox="0 0 190 60"><path d="M34 6C52 34 84 38 104 32 134 24 128 4 116 12 104 4 96 22 116 34 134 40 160 34 186 26" fill="none" stroke="#a8875a" stroke-width="1.4" stroke-dasharray="2 4"/></svg><img class="av" src="arte/avion.webp" alt=""><img class="ramo" src="arte/ramo.webp" alt=""></div></article>
+ <a class="bot et rv" style="margin-top:2.4rem" href="https://www.google.com/maps/search/?api=1&query=Lima+Per%C3%BA" target="_blank" rel="noopener"><svg viewBox="0 0 20 20"><path d="M10 18s6-5.4 6-10A6 6 0 0 0 4 8c0 4.600 6 10 6 10z"/><circle cx="10" cy="8" r="2"/></svg><span>Cómo llegar</span></a>
+ <a class="bot cla et rv" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=XV+a%C3%B1os+de+Sof%C3%ADa&dates=20270313T234500Z/20270314T070000Z&location=Jard%C3%ADn+Las+Nubes" target="_blank" rel="noopener"><svg viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="13" rx="1.500"/><path d="M3 8h14M7 2v4M13 2v4"/></svg><span>Guardar en mi calendario</span></a></section>
+
+<section style="padding-top:5rem"><img class="nube" data-v="-1" src="arte/nube-rosa.webp" alt="" style="left:-7rem;top:1rem"><div class="ruta" data-r="onda2"></div>
+ <h2 class="gui rv" style="margin-top:3.4rem">Tu equipaje</h2>
+ <div id="tag" class="rv"><svg viewBox="0 0 80 136"><g fill="none" stroke-linecap="round"><path d="M40 100C40 74 12 52 16 26 19 4 61 4 64 26 68 52 40 74 40 100" stroke="#8b5a1f" stroke-width="4.600"/><path d="M40 100C40 74 12 52 16 26 19 4 61 4 64 26 68 52 40 74 40 100" stroke="#d9a94f" stroke-width="3"/><path d="M39 99C39 74 11 52 15 26" stroke="#f7dc9c" stroke-width=".9"/></g><rect x="34.500" y="88" width="11" height="17" rx="2.500" fill="#c8923a" stroke="#8b5a1f"/><path d="M35 93h10M35 98h10" stroke="#f3d08a"/><circle cx="40" cy="117" r="9" fill="none" stroke="#a8752f" stroke-width="5.500"/><circle cx="40" cy="117" r="9.600" fill="none" stroke="#f3d08a" stroke-width="1.600"/></svg><div><p><span class="et">Código de vestimenta</span>Formal</p></div></div></section>
+
+<section style="padding-top:8rem"><img class="nube" data-v="1" src="arte/nube-lila.webp" alt="" style="right:-5rem;top:3rem"><div class="ruta" data-r="rizo"></div>
+ <h2 class="gui rv" style="margin:3rem 0 2.6rem">Regalos</h2>
+ <div id="sobre" class="rv"><div id="esq"><i>Mesa de regalos</i><p>Lo más importante para mí es contar con tu presencia y compartir juntos esta fecha tan especial. Si además deseas obsequiarme algo, podrás encontrar algunas sugerencias en mi mesa de regalos. ¡Gracias por acompañarme en este día tan especial!</p></div>
+ <div id="sob"><svg viewBox="0 0 294 190" preserveAspectRatio="none"><path d="M0 0L147 112 294 0V-9H0Z" fill="#f6cfce"/><path d="M0 190L120 92M294 190L174 92" stroke="#dc9aa4" stroke-width=".8"/><path d="M0 0L147 112 294 0" fill="none" stroke="#c4914a" stroke-width="2"/></svg><img class="flo" src="arte/praderita.webp" alt=""></div><img id="sello" src="arte/sello.webp" alt=""></div>
+ <div class="cen rv" style="margin-top:1.6rem"><div class="et" style="font-size:1rem;color:#a76f79">Lista de regalos &nbsp; No. de evento</div><p style="font-size:2rem;letter-spacing:.05em">51234876</p></div>
+ <button class="bot et rv" id="lista"><svg viewBox="0 0 20 20"><path d="M3 9h14v8H3zM2 6h16v3H2zM10 6v11M10 6C6 6 5 2 8 2s2 4 2 4 0-4 2-4 2 4-2 4z"/></svg><span>Ver mesa de regalos</span></button></section>
+
+<section style="padding-top:7rem"><img class="nube" data-v="-1" src="arte/nube-rosa.webp" alt="" style="right:-5rem;top:1rem"><div class="ruta" data-r="corazon"></div>
+ <h2 class="gui rv" style="margin-top:2rem">Check-in</h2><div class="cen rv"><div class="et">Confirma tu asistencia</div><i style="font-size:1.5rem">Antes del 27 de febrero</i></div>
+ <form id="rsvp" class="rv"><div><label class="et" for="quien">Pasajero</label><input type="text" id="quien" placeholder="Tu nombre o tu familia" autocomplete="name" required>
+  <fieldset><legend class="et">¿Vienes al vuelo?</legend><label><input type="radio" name="va" id="va-si" value="Sí, voy a bordo" checked><span>Sí, voy a bordo</span></label><label><input type="radio" name="va" id="va-no" value="No podré volar"><span>No podré volar</span></label></fieldset>
+  <label class="et" for="msj">Un mensaje para Sofía <span style="text-transform:none;letter-spacing:0">(opcional)</span></label><textarea id="msj" rows="2" placeholder="Escríbele unas palabras" style="margin-bottom:0"></textarea></div>
+  <div><button class="bot et">Confirmar asistencia</button><em id="resp" aria-live="polite">Escribe tu nombre y apellido o el de tu familia (por ejemplo, «Familia Ramírez Torres») para reservar tu asiento.</em></div></form></section>
+
+<section id="final"><div class="ruta" data-r="onda" style="margin:7rem auto 3rem"></div><img class="nube" data-v="1" src="arte/nube-lila.webp" alt="" style="left:-5rem;top:2rem">
+ <div class="gui rv">Te espero a bordo</div><div class="gui rv">Sofía</div><p class="rv">13 · 03 · 2027</p><img class="flo rv" src="arte/pradera.webp" alt=""><div id="firma">Invitación de muestra · Reltiq Tech</div></section>
+</main>
+<button id="musica" aria-pressed="false" aria-label="Música" hidden><i><b></b><b></b><b></b><b></b></i><span class="et">&nbsp; Música &nbsp;</span></button>
+<audio id="son" src="arte/musica.mp3" loop preload="none"></audio>
+<script>
+{const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],lim=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),sua=x=>{x=lim(x);return x*x*(3-2*x)},sal=x=>1-Math.pow(1-lim(x),3),mez=(a,b,k)=>a+(b-a)*k;
+const REEL=location.hash=='#reel',QUIETO=!REEL&&matchMedia('(prefers-reduced-motion:reduce)').matches,rem=()=>parseFloat(getComputedStyle(document.documentElement).fontSize);
+const ENTREGA=new Date('2027-03-13T18:45:00-05:00').getTime();let T=0,abre=null,U=rem();
+if(REEL)document.documentElement.style.setProperty('--alto','69rem');
+history.scrollRestoration='manual';
+
+// rosa de los vientos con caras en relieve
+{let h='<defs><linearGradient id="o1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1cd87"/><stop offset="1" stop-color="#c18c40"/></linearGradient><linearGradient id="o2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b17a34"/><stop offset="1" stop-color="#8f5d25"/></linearGradient></defs><g fill="none" stroke="#c9954b"><circle r="80" stroke-width="1.100"/><circle r="74" stroke-width="2" stroke-dasharray=".1 6.350" stroke-linecap="round"/><circle r="54" stroke-width=".9"/></g>';
+ const p=(L,w,a)=>`<g transform="rotate(${a})"><path d="M0 0L0 ${-L}L${-w} ${-w}Z" fill="url(#o1)"/><path d="M0 0L0 ${-L}L${w} ${-w}Z" fill="url(#o2)"/><path d="M0 0L0 ${-L}" stroke="#ffe2a6" stroke-width=".5"/></g>`;
+ for(let i=0;i<4;i++)h+=p(52,8.5,45+i*90);for(let i=0;i<4;i++)h+=p(104,11.5,i*90);$('#rosa').innerHTML=h+'<circle r="3.500" fill="#f5d692" stroke="#8f5d25" stroke-width=".7"/>'}
+
+// rutas punteadas
+const RUTAS={onda:[70,'M4 56C50 58 78 16 128 24S196 58 236 42 300 6 346 10'],onda2:[70,'M4 12C40 4 60 18 92 40S150 52 188 30 260 24 288 46 330 60 346 56'],corazon:[118,'M2 104C70 110 150 118 205 82 240 56 224 8 196 12 182 14 175 24 175 34 175 24 168 14 154 12 126 8 110 56 145 82 200 118 280 110 348 104'],rizo:[100,'M2 58C60 78 120 82 172 70 214 56 206 14 172 16 138 18 136 60 176 72 230 86 300 84 348 78']},NS='http://www.w3.org/2000/svg';
+const rutas=$$('.ruta').map((e,i)=>{const[h,d]=RUTAS[e.dataset.r];e.innerHTML=`<svg viewBox="0 0 350 ${h}"><defs><mask id="m${i}" maskUnits="userSpaceOnUse" x="-10" y="-10" width="370" height="${h+20}"><path d="${d}" fill="none" stroke="#fff" stroke-width="9"/></mask></defs><path mask="url(#m${i})" d="${d}" fill="none" stroke="#9c7b52" stroke-width="2" stroke-dasharray=".1 6" stroke-linecap="round"/></svg><img class="viaj" src="arte/avion.webp" alt="">`;const m=e.querySelector('mask path'),L=m.getTotalLength();m.style.strokeDasharray=L+' '+L;return{e,m,L,av:e.querySelector('.viaj'),t0:null}});
+
+// fotos apiladas
+const FO=['foto2','foto3','foto1'],GI=[-2.5,3.2,-5.5];$('#fotos').innerHTML=FO.map(f=>`<figure><img src="arte/${f}.webp" alt="" draggable="false"></figure>`).join('');const figs=$$('#fotos figure');let orden=[0,1,2],cambio=-9,ultimo=0;
+const pasa=(dir=1)=>{if(T-cambio<.75)return;cambio=ultimo=T;fuera=orden[0];lado=dir;orden=[...orden.slice(1),fuera]};let fuera=null,lado=1,tx=null;
+$('#fotos').addEventListener('pointerdown',e=>tx=e.clientX);$('#fotos').addEventListener('click',e=>pasa(tx!=null&&e.detail&&e.clientX<tx-8?-1:1));$('#fotos').addEventListener('pointercancel',e=>{if(tx!=null&&Math.abs(e.clientX-tx)>14)pasa(Math.sign(e.clientX-tx))});
+
+$('#cuenta').innerHTML=['Días','Horas','Min','Seg'].map(x=>`<div><b>0</b><span class="et">${x}</span></div>`).join('');const nums=$$('#cuenta b');
+const rev=$$('.rv').map(e=>({e,t0:null})),nubes=$$('.nube[data-v]'),libre=$('[data-libre]'),mus=$('#musica'),bar=$$('#musica b'),etq=$('#musica span'),son=$('#son');
+
+// despegue: curva del avión sobre el pasaporte (coordenadas de la maqueta de 390)
+const vuelo=document.createElementNS(NS,'path');vuelo.setAttribute('d','M214 362C250 318 296 262 306 200 316 140 318 96 282 66 240 32 150 34 60 60 20 72 -40 80 -90 70');const VL=vuelo.getTotalLength();
+const punto=k=>{const p=vuelo.getPointAtLength(VL*k),q=vuelo.getPointAtLength(Math.min(VL,VL*k+1.5)),r=vuelo.getPointAtLength(Math.max(0,VL*k-1.5));return[p.x,p.y,Math.atan2(q.y-r.y,q.x-r.x)*180/Math.PI+90]};
+const azar=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)},kv=t=>{const x=lim((t-.35)/2.5);return x*x*(1.9-.9*x)};
+const POL=Array.from({length:230},(_,i)=>{const te=.45+2.2*(i/230),[x,y]=punto(kv(te));return{te,x:x+(azar(i)-.5)*26,y:y+(azar(i+500)-.5)*26,vx:(azar(i+900)-.5)*20,vy:6+azar(i+1300)*22,r:1+azar(i+1700)*3.4,v:1.1+azar(i+2100)*1.5,f:azar(i+77)*9}});
+const cx=$('#polvo').getContext('2d'),cu=$$('#cuerda path'),sec=$$('.pase .s'),foil=$$('.foil');
+let polvoVivo=true;
+function abrir(){if(abre!=null)return;abre=T;$('#toca').tabIndex=-1;if(!REEL){son.volume=.55;son.play().then(()=>mus.setAttribute('aria-pressed','true')).catch(()=>{});mus.hidden=false}document.body.style.overflowY=''}
+$('#pasap').onclick=$('#toca').onclick=abrir;
+mus.onclick=()=>{if(son.paused){son.play().catch(()=>{});mus.setAttribute('aria-pressed','true')}else{son.pause();mus.setAttribute('aria-pressed','false')}};
+if(!REEL)document.body.style.overflowY='hidden';
+
+function portada(a){ // a = segundos desde el toque
+ const s=sua(a/.5);$('#salu').style.opacity=$('#toca').style.opacity=1-s;$('#toca').style.visibility=$('#salu').style.visibility=s>=1?'hidden':'';
+ $('#toca').style.scale=a<=0?1+.035*Math.sin(T*3.2):1;
+ // cuerda: tensa, se suelta y cae
+ const c=lim(a/1.15),o=1-sua((a-.75)/.45),w=Math.sin(a*17)*9*(1-c)*(a>0),y=57+c*c*22;$('#cuerda').style.opacity=o;
+ const d=a<=0?'M32 57L360 57':`M${32+c*8} ${y-c*12}C120 ${y+w+c*30} 160 ${y-w-c*8} 205 ${y+c*24}S300 ${y+w+c*16} ${360-c*6} ${y-c*20}`;cu.forEach(p=>p.setAttribute('d',d));
+ // avión
+ const k=kv(a),[X,Y,R]=punto(k),av=$('#avion'),lev=Math.sin(lim((a-.1)/1.2)*Math.PI);const gi=a<=.35?37:R,m=sua((a-.35)/.5),ang=mez(37,R,m),es=mez(1,.68,sua((a-.9)/1.6))*(1+.1*lev);
+ av.style.transform=`translate(${X*U/10}px,${(Y+(a<=0?0:0))*U/10}px) rotate(${ang}deg) scale(${es})`;av.style.opacity=1-sua((a-2.05)/.75);av.style.filter=`drop-shadow(${.2+lev*.9}rem ${.35+lev*1.6}rem ${.3+lev*.7}rem rgba(110,45,50,${.45-lev*.15}))`;av.style.visibility=a>2.9?'hidden':'';
+ // polvo de oro
+ if(a>.3&&a<6||polvoVivo){cx.clearRect(0,0,780,1380);polvoVivo=a>.3&&a<6;if(polvoVivo)for(const p of POL){const e=a-p.te;if(e<0||e>p.v)continue;const f=Math.sin(e/p.v*Math.PI)**.6*(.6+.4*Math.sin(T*13+p.f)),x=(p.x+p.vx*e)*2,y=(p.y+p.vy*e)*2,r=p.r*2;cx.globalAlpha=lim(f);const g=cx.createRadialGradient(x,y,0,x,y,r*2.1);g.addColorStop(0,'#fff6d8');g.addColorStop(.35,'#ffe0a0cc');g.addColorStop(1,'#ffd58a00');cx.fillStyle=g;cx.beginPath();cx.arc(x,y,r*2.1,0,7);cx.fill();if(p.r>2.4){cx.fillStyle='#fffaf0';cx.beginPath();const l=r*2.6;for(let j=0;j<8;j++){const q=j%2?r*.28:l;cx.lineTo(x+Math.cos(j*Math.PI/4)*q,y+Math.sin(j*Math.PI/4)*q)}cx.fill()}}cx.globalAlpha=1}
+ // pasaporte baja
+ const b=lim((a-1.95)/2.25),bj=b<.5?4*b*b*b*(1-.0)*.5*2/2:1-Math.pow(-2*b+2,3)/2,pa=$('#pasap');pa.style.transform=`translateY(${bj*(62+(parseFloat(getComputedStyle($('#mesa')).top)||0)/U)}rem)`;pa.style.visibility=b>=1?'hidden':'';
+ const br=((T*.33)%1.35)*1.5-.45;$('#brillo i').style.transform=`translateX(${br*217}%)`;foil.forEach(f=>f.style.backgroundPosition=`${120-br*130}% 0`);
+ // textos del pase
+ sec.forEach((e,i)=>{const t=sua((a-4.05-[0,.12,.75,1.65,2,2.3,2.6][i])/.55);e.style.opacity=t;if(i==1)e.style.filter=`blur(${(1-t)*.5}rem)`});
+ const n=sua((a-5)/1);$('#nom').style.clipPath=`inset(-20% ${100-n*78-(n>0?0:0)}% -20% 0)`;if(n>=1)$('#nom').style.clipPath='none';$('#nom').style.opacity=n>0?1:0}
+
+let tamA='';
+function pinta(t){T=t;const H=innerHeight,sy=scrollY;const a=abre==null?0:t-abre;
+ if(QUIETO&&abre!=null&&a<9){abre=t-9;return pinta(t)}
+ if(sy<H*1.4||tamA!==U){portada(a);tamA=U}
+ for(const r of rev){const b=r.e.getBoundingClientRect();if(r.t0==null&&abre!=null&&b.top-(r.dy||0)<H*.9&&b.bottom>0&&sy>5)r.t0=t;const k=QUIETO?1:r.t0==null?0:sal((t-r.t0)/.95);if(r.k===k)continue;r.k=k;r.dy=(1-k)*26;r.e.style.opacity=k;r.e.style.translate=`0 ${r.dy}px`}
+ for(const r of rutas){const b=r.e.getBoundingClientRect(),v=b.top<H*.98&&b.bottom>-60;if(v&&r.t0==null&&abre!=null&&sy>5)r.t0=t;if(!v)continue;const e=r.t0==null?0:t-r.t0,k=QUIETO?.6:sua(e/3.6);r.m.style.strokeDashoffset=r.L*(1-(QUIETO?1:k));const z=r.L*lim(k,.004,.996),p=r.m.getPointAtLength(z),q=r.m.getPointAtLength(z+1.5),o=r.m.getPointAtLength(z-1.5),f=b.width/350;r.av.style.transform=`translate(${p.x*f}px,${p.y*f}px) rotate(${Math.atan2(q.y-o.y,q.x-o.x)*180/Math.PI+90}deg)`}
+ nubes.forEach((n,i)=>{const b=n.parentNode.getBoundingClientRect();n.style.transform=QUIETO?'':`translate(${(Math.sin(t*.35+i*2)*1.4*n.dataset.v)*U}px,${(b.top/H)*-1.8*U}px)`});
+ {const x=(t*.055+.2)%1.3-.15;libre.style.transform=`translate(${x*39*U}px,${Math.sin(x*7)*1.6*U}px) rotate(${84+Math.cos(x*7)*12}deg)`}
+ // fotos
+ if(!QUIETO&&rev.find(r=>r.e.id=='fotos').t0!=null&&t-ultimo>3.6&&t-rev.find(r=>r.e.id=='fotos').t0>(REEL?99:3))pasa();
+ {const k=lim((t-cambio)/.7);orden.forEach((f,i)=>{const e=figs[f];let g=GI[i],x=[0,.9,-1.1][i],y=[0,.7,.4][i],z=3-i;if(k<1){const ant=(i+1)%3,s=sua(k);if(f===fuera){const w=Math.sin(k*Math.PI);x=mez(0,x,s)+w*20*lado;g=mez(GI[0],g,s)+w*9*lado;z=k<.5?9:0}else{g=mez(GI[ant],g,s);x=mez([0,.9,-1.1][ant],x,s);y=mez([0,.7,.4][ant],y,s)}}e.style.transform=`translate(${x}rem,${y}rem) rotate(${g}deg)`;e.style.zIndex=z})}
+ // ventanilla
+ {const r=rev.find(r=>r.e.id=='ventana'),k=QUIETO?1:r.t0==null?0:sua((t-r.t0-.15)/1.3);$('#persiana').style.transform=`translateY(${-k*100}%)`;const n=$$('#ventana .nube');n[0].style.transform=`translate(${(((t*.05)%1.6)-.6)*17*U}px,${11*U}px)`;n[1].style.transform=`translate(${(((t*.035+.7)%1.6)-.7)*17*U}px,${3*U}px)`}
+ {const s=Math.max(0,Math.floor((ENTREGA-(REEL?new Date('2026-12-26T19:16:00-05:00').getTime()+t*1000:Date.now()))/1000));[s/86400,s/3600%24,s/60%60,s%60].forEach((v,i)=>{const x=String(Math.floor(v)).padStart(2,'0');if(nums[i].textContent!==x)nums[i].textContent=x})}
+ {const r=rev.find(r=>r.e.id=='tag'),e=r.t0==null?0:t-r.t0;$('#tag').style.rotate=QUIETO?'0deg':(Math.sin(e*2.7)*(6*Math.exp(-e*.55)+.9))+'deg'}
+ {const r=rev.find(r=>r.e.id=='sobre'),k=QUIETO?1:r.t0==null?0:sua((t-r.t0-.45)/1.3);$('#esq').style.transform=`translateY(${(1-k)*14.5}rem)`}
+ // música
+ if(REEL)mus.hidden=!(abre!=null&&sy>H*.55);const ab=1-sua((sy-H*3.1)/(H*.35));etq.style.maxWidth=ab*9+'rem';const vivo=REEL||!son.paused;bar.forEach((b,i)=>b.style.transform=`scaleY(${vivo?.4+.6*Math.abs(Math.sin(t*5+i*1.3)):.3})`)}
+
+const ajusta=()=>{U=rem();tamA='';$('#mesa').style.scale=Math.min(1,$('#portada').offsetHeight/(69*U))};ajusta();addEventListener('resize',ajusta);
+$('#lista').onclick=e=>{const s=e.currentTarget.querySelector('span');s.textContent='Aquí va el enlace de tu lista';setTimeout(()=>s.textContent='Ver mesa de regalos',2600)};
+$('#rsvp').onsubmit=e=>{e.preventDefault();const n=$('#quien').value.trim(),v=$('#va-si').checked;if(!n)return $('#quien').focus();const m=$('#msj').value.trim(),a=document.createElement('a');a.href='https://wa.me/51952182091?text='+encodeURIComponent(`Hola, soy ${n}. ${v?'Sí, voy a bordo':'No podré volar'} a los XV de Sofía.${m?' '+m:''}`);a.target='_blank';a.rel='noopener';a.style.cssText='display:block;color:#a63f60;font-weight:600;padding:1rem';a.textContent='Enviar por WhatsApp';$('#resp').textContent=v?`${n}, tu asiento está listo. Falta un paso: `:`${n}, gracias por avisar. Falta un paso: `;$('#resp').append(a)};
+if(REEL){window.reel={pinta,abrir};pinta(0)}else{const t0=performance.now(),b=()=>{pinta((performance.now()-t0)/1000);requestAnimationFrame(b)};b();document.fonts?.ready.then(()=>tamA='')}
+}
+</script>
+</body></html>
