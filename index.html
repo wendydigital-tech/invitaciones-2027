@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invitaciones web de Reltiq Tech</title><meta name="robots" content="noindex"><meta name="description" content="Ábrelas y pruébalas en tu celular."><meta property="og:type" content="website"><meta property="og:title" content="Invitaciones web de Reltiq Tech"><meta property="og:description" content="Ábrelas y pruébalas en tu celular."><meta property="og:url" content="https://wendydigital-tech.github.io/invitaciones-2027/"><meta property="og:image" content="https://wendydigital-tech.github.io/invitaciones-2027/vista/boda.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;600;700&display=swap" rel="stylesheet"><style>
+:root{color-scheme:only light;--bg:#ddd5ff;--ink:#1c1140;--vi:#5a2be2;--ro:#ff5d7d}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip}.in{max-width:1200px;margin:auto;padding:0 24px}
+h1,h2,h3{line-height:1.06;margin:0;letter-spacing:-.02em;text-wrap:balance}h1{font-size:clamp(34px,5vw,52px);max-width:17em}h2{font-size:clamp(32px,4vw,44px)}h3{font-size:24px}p{margin:10px 0 0;max-width:66ch}a{color:inherit}
+header{padding:44px 0 34px}button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--vi);outline-offset:4px}
+.tel{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;padding-bottom:76px}.tel article{display:flex;flex-direction:column}.ap{border:0;padding:0;background:none;display:block;width:100%;max-width:318px;margin:0 auto 22px;position:relative;aspect-ratio:300/612;border-radius:44px;transition:transform .35s cubic-bezier(.2,.9,.3,1.2)}.ap:hover{transform:translateY(-8px) rotate(-1deg)}
+.pan{position:absolute;inset:0;border:9px solid #150c30;border-radius:44px;overflow:hidden;background:#150c30;container-type:inline-size;box-shadow:0 26px 44px #3a218a4d}.pan iframe{border:0;width:390px;height:820px;transform-origin:0 0;pointer-events:none;position:absolute;left:0;top:0}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:8px 26px;border-radius:30px;border:0;background:var(--vi);color:#fff;font-weight:600;text-decoration:none}.tel .bt{margin-top:18px;align-self:start}.tel p{flex:1}
+dialog{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;background:#150c30}dialog iframe{border:0;width:100%;height:100%;display:block}dialog button{position:absolute;left:14px;top:14px;z-index:2;min-height:44px;padding:6px 20px;border-radius:24px;border:0;background:#fff;color:var(--ink);font-weight:600;box-shadow:0 4px 14px #0006}
+@media(max-width:820px){.tel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:10px 24px 64px;gap:24px}.tel article{flex:0 0 min(78vw,300px);scroll-snap-align:center}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<div class="in"><header><h1>Invitaciones web que se abren, se tocan y se recuerdan</h1><p>Toca un celular para abrir la invitación completa y probarla. Los nombres, fechas y locales son de muestra.</p></header>
+<div class="tel" id="tel"></div></div>
+<dialog id="dlg" aria-label="Invitación en pantalla completa"><button id="cer">Cerrar</button></dialog>
+<script>{
+const T=[['boda','El lago de los cisnes','Boda. Se rompe el lacre, la cámara cruza el arco de rosas y anochece mientras lees. La fecha se raspa.'],['blanca','Fiesta blanca 2027','Año Nuevo. Enciendes la bola de espejos, entras en ella y el reloj llega a las doce. Hay doce uvas y cábalas peruanas.'],['heroes','Los Guardianes del Portal','Cumpleaños. Mantienes presionado para abrir el portal y cada invitado elige su poder.']];
+const tel=document.querySelector('#tel'),dlg=document.querySelector('#dlg');
+tel.innerHTML=T.map(([f,n,d])=>`<article><button class="ap" data-f="${f}" aria-label="Abrir ${n}"><span class="pan"><iframe src="${f}.html" title="${n}" tabindex="-1" loading="lazy"></iframe></span></button><h3>${n}</h3><p>${d}</p><button class="bt" data-f="${f}">Abrir invitación</button></article>`).join('');
+const aj=()=>tel.querySelectorAll('.pan').forEach(p=>{const s=p.clientWidth/390;p.firstChild.style.transform=`scale(${s})`;p.firstChild.style.height=p.clientHeight/s+'px'});aj();addEventListener('resize',aj);
+const cerrar=()=>{dlg.querySelector('iframe')?.remove();document.body.style.overflow=''};
+tel.onclick=e=>{const b=e.target.closest('[data-f]');if(!b)return;const f=document.createElement('iframe');f.src=b.dataset.f+'.html';f.title='Invitación';dlg.append(f);dlg.showModal();document.body.style.overflow='hidden'};
+document.querySelector('#cer').onclick=()=>dlg.close();dlg.onclose=cerrar;
+}</script></body></html>
