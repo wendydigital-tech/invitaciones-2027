@@ -121,11 +121,11 @@ $$('#ap .n').forEach((n,i)=>an(n,[{opacity:.9},{opacity:0,transform:`translateX(
 setTimeout(()=>{an(ap,[{opacity:1},{opacity:0}],1500,0,'ease-out');$('main').style.transformOrigin='50% calc(var(--h)*.5)';an('main',[{transform:'scale(1.1)',filter:'blur(12px)'},{transform:'none',filter:'blur(0)'}],1700,0,'cubic-bezier(.2,.7,.2,1)').finished.then(q=>q.cancel());$('#p1').classList.add('ve')},Q?20:4300);setTimeout(lista,Q?50:5900)};
 $('#libro').onclick=abre;ap.addEventListener('click',abre);
 const mira=()=>{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('ve');io.unobserve(e.target)}}),{threshold:.2});$$('.rv').forEach(e=>io.observe(e))};
-// páginas del cuento: giran por el lomo al deslizar
-const ho=$$('.hoja'),N=ho.length;let act=-1;ho.forEach((e,i)=>e.style.zIndex=N-i);
-const pinta=()=>{const c=$('#cuento').getBoundingClientRect(),h=innerHeight,k=L(-c.top/(c.height-h))*(N-1+.35);let vis=0;
-ho.forEach((e,i)=>{const p=i<N-1?S((k-i-.42)/.58):0;if(p<.5)vis=vis||i+1;e.style.transform=p?`rotateY(${-p*108}deg)`:'';e.style.setProperty('--s',.25+p*.75);e.style.visibility=p>=1||(i&&S((k-i+1-.42)/.58)<=0)?'hidden':'visible'});vis=(vis||N)-1;
-if(va&&vis!=act){if(act>=0&&c.bottom>h*.5)fx('pagina',.5);act=vis;ho[act].classList.add('ve');$$('.hoja video').forEach(v=>ho[act].contains(v)?v.play().catch(()=>{}):v.pause())}
+// páginas del cuento: se levantan apenas y se desvanecen como un velo; kk persigue al deslizamiento para que nunca salte
+const ho=$$('.hoja'),N=ho.length;let act=-1,kk=0,su=0;ho.forEach((e,i)=>e.style.zIndex=N-i);
+const pinta=()=>{const c=$('#cuento').getBoundingClientRect(),h=innerHeight,kt=L(-c.top/(c.height-h))*(N-1+.35);if(Q||Math.abs(kt-kk)>1.3||Math.abs(kt-kk)<.002)kk=kt;else{kk+=(kt-kk)*.045;if(!su)su=requestAnimationFrame(()=>{su=0;pinta()})}const k=kk;let vis=0;
+ho.forEach((e,i)=>{const p=i<N-1?S((k-i-.3)/.7):0;if(p<.5)vis=vis||i+1;e.style.transform=p?`translate(${-p*3}%,${-p*2}%) rotateY(${-p*9}deg)`:'';e.style.opacity=1-S(p/.85);e.style.visibility=p>=1||(i&&(k-i+1-.3)<=0)?'hidden':'visible'});vis=(vis||N)-1;
+if(va&&vis!=act){if(act>=0&&c.bottom>h*.5){fx('pagina',.16);chispa(12,W/2,H*.45,130,'e');chispa(16,W/2,H*.45,170)}act=vis;ho[act].classList.add('ve');$$('.hoja video').forEach(v=>ho[act].contains(v)?v.play().catch(()=>{}):v.pause())}
 if(!va)return;const m=h/2,f=$('#final').getBoundingClientRect(),n=f.top<m?'final':c.bottom<m?'resto':act==2?'corazon':act?'cuento':'portada';if(n!=esc){esc=n;mezcla()}};
 let pe=0;addEventListener('scroll',()=>{if(!pe){pe=1;requestAnimationFrame(()=>{pe=0;pinta()})}},{passive:true});addEventListener('resize',pinta);pinta();
 const cen=e=>{const b=e.getBoundingClientRect(),o=cv.getBoundingClientRect();return[b.left-o.left+b.width/2,b.top-o.top+b.height/2,b.width]};
