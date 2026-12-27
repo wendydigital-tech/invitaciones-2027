@@ -5,8 +5,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Marcellus&family=Pinyon+Script&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--w:min(100vw,480px);--u:calc(var(--w)/39);--h:100vh;--tinta:#574a3d;--hondo:#3c4637;--oro:linear-gradient(105deg,#8f6426,#d6ab5e 28%,#a87833 48%,#e4c07c 68%,#94682a)}
+:root{color-scheme:light;--w:min(100vw,max(480px,min(var(--h)*.62,640px)));--u:calc(var(--w)/39);--h:100vh;--tinta:#574a3d;--hondo:#3c4637;--oro:linear-gradient(105deg,#8f6426,#d6ab5e 28%,#a87833 48%,#e4c07c 68%,#94682a)}
 @supports(height:100svh){:root{--h:100svh}}
+@media(orientation:landscape) and (max-height:500px){:root{--w:calc(var(--h)*.78)}}
 *{box-sizing:border-box;margin:0}html{overflow-x:clip;scrollbar-width:none;background:#e9dfce}html::-webkit-scrollbar{display:none}
 body{width:var(--w);margin:auto;position:relative;color:var(--tinta);font:500 calc(var(--u)*1.75)/1.45 'Cormorant Garamond',Georgia,serif;background:url(arte/papel.webp) top/100% auto;text-align:center;overflow-x:clip}
 body.cerrada{height:var(--h);overflow:hidden}
